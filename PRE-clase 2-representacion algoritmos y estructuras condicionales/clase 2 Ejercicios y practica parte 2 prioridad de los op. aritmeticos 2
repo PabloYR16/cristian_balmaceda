@@ -1,0 +1,13 @@
+// Clase2 Capitulo: Entidades Primitivas -> Ejercicios
+Proceso Ejercicios
+	//Prioridad de los operadores aritmeticos
+	definir resultado,num1,num2 Como Entero;
+	Escribir "Digite un numero: ";//digitar el 10
+	leer num1;
+	escribir "Digite otro numero: "; //Digitamos 8
+	Leer num2;
+	
+	resultado <- num1 + num2;
+	
+	escribir "El resultado es: ", resultado; // el resultado es 18
+FinProceso
